@@ -1,5 +1,5 @@
 # Inventory & Task Manager (with AI-Assisted Restock Forecasting)
-
+![CI](https://github.com/Hema9490/inventory-task-manager/actions/workflows/ci.yml/badge.svg)
 A Flask REST API that manages inventory items, tasks, and sales/restock
 orders, with a lightweight ML layer that forecasts when an item will run
 out of stock. Built to be end-to-end explainable: no hidden ORM magic,
